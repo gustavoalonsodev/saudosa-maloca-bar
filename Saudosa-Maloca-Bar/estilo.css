@@ -1,0 +1,175 @@
+/* =========================================================
+   estilo.css — Modelo 2: Lanchonete
+   Todo o visual do site está aqui.
+   Para mudar as cores, procure os comentários TROQUE A COR
+   e troque o código que começa com #.
+   ========================================================= */
+
+/* 1. A PÁGINA */
+body {
+  background-color: #111111;   /* TROQUE A COR: fundo da página */
+  color: #ffffff;              /* TROQUE A COR: cor das letras */
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* 2. O TOPO (nome e menu) */
+.topo {
+  background-color: #ff0000;   /* TROQUE A COR: fundo do topo */
+  padding: 12px 32px;
+  display: flex;               /* nome de um lado, menu do outro */
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca {
+  color: #ffcc00;              /* TROQUE A COR: nome da lanchonete */
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.menu a {
+  color: #ffcc00;              /* TROQUE A COR: letras do menu */
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* 3. O DESTAQUE (texto + foto grande) */
+.destaque {
+  display: flex;               /* texto e foto lado a lado */
+  align-items: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+.destaque-texto {
+  flex: 1;
+}
+
+h1 {
+  color: #ff0000;              /* TROQUE A COR: título principal */
+  font-size: 44px;
+  margin-top: 0;
+}
+
+.destaque-foto {
+  width: 420px;
+  border-radius: 24px;
+}
+
+/* 4. O BOTÃO */
+.botao {
+  display: inline-block;
+  background-color: #ffa200;   /* TROQUE A COR: fundo do botão */
+  color: #9e0f0f;              /* TROQUE A COR: letra do botão */
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* :hover = quando o mouse passa em cima */
+.botao:hover {
+  background-color: #ff0000;   /* TROQUE A COR: botão com o mouse em cima */
+  color: #ffa200;
+}
+
+/* 5. AS SEÇÕES */
+.secao {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 32px;
+}
+
+h2 {
+  color: #ff0000;              /* TROQUE A COR: títulos das seções */
+  font-size: 30px;
+}
+
+/* 6. O CARDÁPIO (cartões) */
+.cartoes {
+  display: flex;               /* cartões lado a lado */
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.cartao {
+  background-color: #ffa200;   /* TROQUE A COR: fundo dos cartões */
+  border: 2px solid #ff0000;   /* TROQUE A COR: borda dos cartões */
+  border-radius: 20px;
+  padding: 16px;
+  flex: 1;
+  min-width: 240px;
+}
+
+.cartao img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+.cartao h3 {
+  margin-bottom: 4px;
+}
+
+.preco {
+  color: #ff0000;              /* TROQUE A COR: preço */
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* 8. O RODAPÉ */
+.rodape {
+  background-color: #ffa200;   /* TROQUE A COR: fundo do rodapé */
+  color: #FDE68A;              /* TROQUE A COR: letras do rodapé */
+  text-align: center;
+  padding: 24px;
+  margin-top: 32px;
+}
+
+
+/* Integração com a página de pedidos e ajustes entre as seções. */
+* { box-sizing: border-box; }
+.destaque-foto { max-width: 100%; height: auto; }
+.botao-pedidos { margin: 8px 0; }
+.divisor { display: flex; align-items: center; gap: 12px; max-width: 936px; margin: 12px auto; width: calc(100% - 48px); }
+.divisor::before, .divisor::after { content: ""; height: 1px; flex: 1; background: #783818; }
+.divisor span { width: 7px; height: 7px; background: #ffa200; transform: rotate(45deg); }
+.cartao { color: #24150c; min-width: min(240px, 100%); }
+.preco { color: #800c0c; }
+.cartao img { display: block; aspect-ratio: 3 / 2; object-fit: cover; }
+/* O embed recebe a altura do Instagram; só o placeholder usa estilo de cartão. */
+.reel-moldura { width: 100%; max-width: 420px; margin-inline: auto; container-type: inline-size; }
+.reel-moldura blockquote { margin: 0 auto; padding: 16px; text-align: center; border: 1px solid #783818; border-radius: 12px; }
+.reel-moldura iframe { display: block; width: 100% !important; max-width: 100% !important; min-width: 0 !important; margin: 0 auto !important; border: 0; min-height: 680px; }
+@supports (width: 1cqw) {
+  .reel-moldura iframe { min-height: calc(177.78cqw + 110px); }
+}
+.reel-moldura a, .reel-link a { color: #ffcc00; }
+.reel-link { text-align: center; margin: 12px 0 0; }
+.espaco-iframe { margin: 0; }
+.espaco-iframe iframe { display: block; width: 100%; max-width: 100%; height: 360px; border-radius: 20px; }
+.rodape { color: #24150c; }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+@media (max-width: 760px) {
+  .topo { flex-wrap: wrap; gap: 12px; padding: 14px 20px; }
+  .menu { display: flex; flex-wrap: wrap; gap: 8px 15px; }
+  .menu a { margin: 0; }
+  .destaque { flex-direction: column; align-items: stretch; gap: 18px; padding: 28px 20px; }
+  .destaque-foto { width: 100%; }
+  h1 { font-size: clamp(30px, 8vw, 44px); }
+  .secao { padding: 14px 20px; }
+  .espaco-iframe iframe { height: 285px; }
+}
+
+/* Identidade compartilhada entre o cardápio e o site de pedidos. */
+.topo-marca { background: #171210; border-bottom: 2px solid #ff0000; }
+.topo { background: #171210; border-bottom: 2px solid #ff0000; }
+.marca-identidade { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.marca-identidade img { display: block; width: 96px; height: 76px; flex: 0 0 96px; object-fit: cover; border-radius: 9px; }
+.marca-identidade .marca { color: #ffcc00; font: 700 clamp(18px, 4vw, 26px)/1.12 Arial,sans-serif; margin: 0; }
+@media(max-width:480px) {
+  .marca-identidade img { width: 76px; height: 60px; flex-basis: 76px; }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saudosa Maloca Bar | Cardápio</title>
+  <!-- Esta linha liga a página ao arquivo de estilo (o visual do site) -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- 1. TOPO: nome da lanchonete e menu -->
+  <div class="topo">
+    <div class="marca-identidade">
+      <img src="imagens/logo-saudosa-maloca.png" alt="Logo Saudosa Maloca Bar" width="96" height="96">
+      <p class="marca">Saudosa Maloca Bar</p>
+    </div>
+    <div class="menu">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#video">Como fazemos</a>
+      <a href="#mapa">Onde estamos</a>
+    </div>
+  </div>
+
+  <!-- 2. DESTAQUE: texto de um lado, foto do outro -->
+  <div class="destaque">
+    <div class="destaque-texto">
+      <h1>O lanche mais gostoso da Maloca</h1>
+      <p>Pão fresquinho, ingredientes da região e aquele molho da casa que todo mundo pede.</p>
+      <a href="#cardapio" class="botao">Ver cardápio</a>
+      <a href="../Pedidos-Saudosa-Maloca-Bar/index.html" class="botao botao-pedidos">Fazer pedido</a>
+    </div>
+    <!-- TROQUE A FOTO: coloque a sua na pasta imagens com o nome capa.jpg -->
+    <img src="imagens/capa.jpg" alt="Lanches da casa" class="destaque-foto">
+  </div>
+
+  <!-- 3. CARDÁPIO (três cartões com foto e preço) -->
+  <div class="secao" id="cardapio">
+    <h2>Cardápio</h2>
+    <div class="cartoes">
+
+      <div class="cartao">
+        <img src="imagens/lanche-1.jpg" alt="X-Vila">
+        <h3>X-Vila</h3>
+        <p>Hambúrguer artesanal, queijo, alface, tomate e molho da casa.</p>
+        <p class="preco">R$ 24,90</p>
+      </div>
+
+      <div class="cartao">
+        <img src="imagens/lanche-2.jpg" alt="Pizza brotinho">
+        <h3>Pizza brotinho</h3>
+        <p>Massa fina com mussarela, tomate e manjericão.</p>
+        <p class="preco">R$ 19,90</p>
+      </div>
+
+      <div class="cartao">
+        <img src="imagens/lanche-3.jpg" alt="Sorvete da casa">
+        <h3>Sorvete da casa</h3>
+        <p>Duas bolas com calda quente de chocolate.</p>
+        <p class="preco">R$ 12,90</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divisor" aria-hidden="true"><span></span></div>
+
+  <!-- 4. VÍDEO DO INSTAGRAM -->
+  <div class="secao" id="video">
+    <h2>Veja a nossa Lanchonete</h2>
+    <div class="reel-moldura">
+      <blockquote class="instagram-media"
+        data-instgrm-permalink="https://www.instagram.com/reel/DfR8zI3P8X9/"
+        data-instgrm-version="14">
+        <a href="https://www.instagram.com/reel/DfR8zI3P8X9/">Assistir ao vídeo no Instagram</a>
+      </blockquote>
+    </div>
+    <p class="reel-link"><a href="https://www.instagram.com/reel/DfR8zI3P8X9/" target="_blank" rel="noopener noreferrer">Abrir Reel no Instagram</a></p>
+    <script async src="https://www.instagram.com/embed.js"></script>
+  </div>
+
+  <div class="divisor" aria-hidden="true"><span></span></div>
+
+  <!-- 5. MAPA DO GOOGLE MAPS -->
+  <div class="secao" id="mapa">
+    <h2>Onde estamos</h2>
+    <!-- COLE AQUI O IFRAME DO MAPA
+         (Google Maps > Compartilhar > Incorporar um mapa > Copiar HTML)
+         Depois apague a linha <p class="espaco-iframe"> logo abaixo. -->
+    <p class="espaco-iframe"><iframe title="Localização da lanchonete no Google Maps" src="https://www.google.com/maps/embed?pb=!4v1795982892690!6m8!1m7!1s0UJ5oRcWLJPThLL039UUog!2m2!1d-23.19724782112627!2d-47.28676017154324!3f88.18844999206416!4f0.3759502365293912!5f0.4000000000000002" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></p>
+  </div>
+
+  <!-- 6. RODAPÉ -->
+  <div class="rodape">
+    <p>Rua das Flores, 123 &middot; Salto/SP</p>
+    <p>Aberto de terça a domingo, das 18h às 23h</p>
+  </div>
+
+</body>
+</html>
