@@ -1,0 +1,201 @@
+/* =============================================
+   CEUNSP · Desenvolvimento Front-End para Web
+   Aula 06 · Exemplo 5 — Clínica veterinária
+   >>> PERSONALIZE: troque as cores e a letra!
+   ============================================= */
+
+/* A página */
+body {
+  background-color: #111111;            /* >>> PERSONALIZE */
+  color: #ffffff;
+  font-family: Arial, sans-serif;       /* >>> PERSONALIZE */
+  margin: 0;
+  padding: 24px 16px;
+}
+
+h1 {
+  color: #ff0000;                       /* >>> PERSONALIZE */
+  text-align: center;
+  margin: 20px 0 4px;
+}
+
+.subtitulo {
+  color: #ffcc00;
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+/* As três colunas, lado a lado (em tela pequena, uma embaixo da outra) */
+.colunas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Cada cartão branco */
+.cartao {
+  background-color: #ffa200;
+  color: #24150c;
+  border: 2px solid #ff0000;
+  width: 370px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+h2 {
+  color: #800c0c;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 20px 0 4px;
+  padding-top: 16px;
+  border-top: 2px solid #fff0d2;
+}
+
+/* Os campos */
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 15px;
+  border: 2px solid #9e0f0f;
+  border-radius: 8px;
+}
+
+input:focus,
+select:focus {
+  border-color: #ff0000;
+  outline: none;
+}
+
+/* Os botões */
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  font-size: 16px;
+  color: #ffffff;
+  background-color: #9e0f0f;            /* >>> PERSONALIZE */
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffcc00;
+  color: #24150c;
+}
+
+.botao-claro {
+  background-color: white;
+  color: #800c0c;
+  border: 2px solid #800c0c;
+}
+
+.botao-claro:hover {
+  background-color: #800c0c;
+  color: white;
+}
+
+/* O aviso do cadastro */
+.aviso {
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+/* As listas (animais e consultas) */
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.lista li {
+  background-color: #fff0d2;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* Cada animal da lista é um botão para abrir a ficha */
+.lista li.animal {
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.lista li.animal:hover {
+  border-color: #9e0f0f;
+}
+
+/* Barra da aula (logo do CEUNSP) */
+
+
+
+.barra-aula img {
+  height: 100px;
+  display: block ;
+  margin: 0 auto;
+}
+
+
+
+/* Navegação e contraste no tema do Sabor da Vila. */
+.atalhos { text-align: center; margin: 0 0 24px; }
+.botao-voltar { display: inline-block; background: #ffa200; color: #800c0c; text-decoration: none; font-weight: bold; border-radius: 30px; padding: 12px 24px; }
+.botao-voltar:hover { background: #ffcc00; }
+.cartao input, .cartao select { background: #fff8e9; color: #24150c; }
+.cartao input:focus, .cartao select:focus { outline: 2px solid #24150c; outline-offset: 2px; }
+button:focus-visible { outline: 2px solid #24150c; outline-offset: 2px; }
+.botao-voltar:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.barra-aula img { max-width: 100%; height: auto; max-height: 100px; object-fit: contain; }
+#ficha { overflow-wrap: anywhere; }
+
+/* Identidade compartilhada entre o cardápio e o site de pedidos. */
+.topo-marca { background: #171210; border-bottom: 2px solid #ff0000; }
+.topo { background: #171210; border-bottom: 2px solid #ff0000; }
+.marca-identidade { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.marca-identidade img { display: block; width: 96px; height: 76px; flex: 0 0 96px; object-fit: cover; border-radius: 9px; }
+.marca-identidade .marca { color: #ffcc00; font: 700 clamp(18px, 4vw, 26px)/1.12 Arial,sans-serif; margin: 0; }
+@media(max-width:480px) {
+  .marca-identidade img { width: 76px; height: 60px; flex-basis: 76px; }
+}
+
+body { padding: 0; }
+.topo-interno { max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 10px 24px; }
+.area-pedidos { max-width: 1120px; padding: 24px; margin: 0 auto; }
+.abertura-pedidos { box-sizing: border-box; background: #271a13; border: 1px solid #73401d; border-radius: 18px; display: grid; grid-template-columns: 1fr minmax(200px, 36%); overflow: hidden; margin-bottom: 24px; }
+.abertura-texto { padding: 28px; align-self: center; }
+.abertura-pedidos h1 { text-align: left; color: #ffcc00; margin: 0 0 10px; font-size: clamp(28px, 5vw, 38px); }
+.abertura-pedidos .subtitulo { text-align: left; color: #fff0d2; margin: 0; line-height: 1.55; }
+.abertura-pedidos img { display: block; width: 100%; height: 180px; object-fit: cover; object-position: center 54%; }
+.colunas { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; }
+.colunas .cartao { width: 100%; min-width: 0; box-sizing: border-box; }
+.ficha-pedido { margin-top: 18px; padding-top: 16px; border-top: 1px solid #9e0f0f; }
+.ficha-pedido p { margin: 0 0 8px; line-height: 1.4; }
+.ficha-pedido p:last-child { margin-bottom: 0; }
+@media(max-width:640px) {
+ .topo-interno {padding: 10px 16px;}
+ .area-pedidos {padding: 16px;}
+ .abertura-pedidos {grid-template-columns: 1fr;}
+ .abertura-texto {padding: 18px;}
+ .abertura-pedidos img {height: 130px;}
+ .colunas {grid-template-columns: 1fr;}
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedidos | Lanchonete Saudosa Maloca Bar</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="topo-marca">
+    <div class="topo-interno">
+      <div class="marca-identidade">
+      <img src="imagens/logo-saudosa-maloca.png" alt="Logo Saudosa Maloca Bar" width="96" height="96">
+      <p class="marca">Saudosa Maloca Bar</p>
+    </div>
+      <nav aria-label="Navegação entre os sites">
+        <a class="botao-voltar" href="../Saudosa-Maloca-Bar/index.html">Ver cardápio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="area-pedidos">
+  <section class="abertura-pedidos" aria-labelledby="titulo-pedidos">
+    <div class="abertura-texto">
+      <h1 id="titulo-pedidos">Faça seu pedido</h1>
+      <p class="subtitulo">Escolha seu lanche, preencha os dados e confira o pedido na ficha.</p>
+    </div>
+    <img src="imagens/capa.jpg" alt="Hambúrguer artesanal da casa" width="800" height="560">
+  </section>
+
+  <div class="colunas">
+
+    <!-- COLUNA 1: cadastrar pedido -->
+    <div class="cartao">
+      <h2>1. Cadastrar pedido</h2>
+
+      <form id="form-cadastro">
+
+        <label for="nome">Nome do cliente</label>
+        <input type="text" id="nome" placeholder="Ex.: João">
+
+        <label for="lanche">Escolha seu lanche</label>
+        <select id="lanche">
+          <option value="Cachorro Quente">Cachorro Quente</option>
+          <option value="X-Bacon">X-Bacon</option>
+          <option value="X-Burguer">X-Burguer</option>
+          <option value="X-Egg">X-Egg</option>
+          <option value="X-Salada">X-Salada</option>
+          <option value="X-Tudo">X-Tudo</option>
+          <option value="X-Vila">X-Vila</option>
+          <option value="Pizza brotinho">Pizza brotinho</option>
+          <option value="Sorvete da casa">Sorvete da casa</option>
+        </select>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" placeholder="Ex.: Av....">
+
+        <label for="telefone">Telefone para contato</label>
+        <input type="text" id="telefone" placeholder="Ex.: (11) 99999-0000">
+
+        <label for="motivo">Observação do pedido</label>
+        <input type="text" id="motivo" placeholder="Ex.: Sem cebola">
+
+        <button type="submit">Cadastrar</button>
+      </form>
+
+      <p id="aviso" class="aviso"></p>
+    </div>
+
+    <!-- COLUNA 2: consultar pedidos -->
+    <div class="cartao">
+      <h2>2. Consultar</h2>
+
+      <label for="busca">Buscar pelo nome do cliente</label>
+      <input type="text" id="busca" placeholder="Digite para filtrar...">
+
+      <ul id="lista" class="lista"></ul>
+
+      <button type="button" id="apagar-tudo" class="botao-claro">
+        Apagar todos os cadastros
+      </button>
+
+      <!-- A ficha fica na mesma área da consulta. -->
+      <section class="ficha-pedido" id="ficha" aria-labelledby="titulo-ficha" hidden>
+        <h2 id="titulo-ficha">3. Ficha de <span id="ficha-nome"></span></h2>
+
+        <p><b>Cliente:</b> <span id="ficha-cliente"></span></p>
+        <p><b>Lanche:</b> <span id="ficha-lanche"></span></p>
+        <p><b>Endereço:</b> <span id="ficha-endereco"></span></p>
+        <p><b>Telefone:</b> <span id="ficha-telefone"></span></p>
+        <p><b>Observação:</b> <span id="ficha-motivo"></span></p>
+      </section>
+    </div>
+
+  </div>
+
+  </main>
+  <script src="script.js"></script>
+
+</body>
+</html>
